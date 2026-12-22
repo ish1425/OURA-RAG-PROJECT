@@ -124,8 +124,13 @@ def invoke_with_rate_limit_retry(model, payload, label):
         try:
             return model.invoke(payload)
         except Exception as exc:
-            status = getattr(exc, "status_code", None)
-            if status != 429 or attempt == 7:
+            status = getattr(exc, "status_code", None) or getattr(exc, "code", None)
+            retryable = status in (429, 500, 502, 503, 504) or type(exc).__name__ in {
+                "ResourceExhausted",
+                "ServiceUnavailable",
+                "InternalServerError",
+            }
+            if not retryable or attempt == 7:
                 raise
             delay = min(20 * (2**attempt), 180)
             print(f"Gemini rate limit during {label}; retrying in {delay}s.", flush=True)
@@ -143,7 +148,7 @@ def corpus_fingerprint(pdf_paths):
 
 
 def evaluate(test_path, results_path, metrics_path, restart=False):
-    load_dotenv(ROOT / ".env")
+    load_dotenv(ROOT / ".env", override=True)
     rows = list(csv.DictReader(test_path.open(encoding="utf-8-sig", newline="")))
     if not rows:
         raise ValueError(f"No questions found in {test_path}")
@@ -186,8 +191,8 @@ def evaluate(test_path, results_path, metrics_path, restart=False):
     gemini_key = os.getenv("GEMINI_API_KEY")
     if not gemini_key:
         raise ValueError("GEMINI_API_KEY is missing from the environment or .env")
-    gemini_model = os.getenv("OURA_EVAL_GEMINI_MODEL", "gemini-2.5-flash")
-    judge_model = os.getenv("OURA_EVAL_GEMINI_JUDGE_MODEL", "gemini-2.5-flash")
+    gemini_model = os.getenv("OURA_EVAL_GEMINI_MODEL", "gemini-3.5-flash-lite")
+    judge_model = os.getenv("OURA_EVAL_GEMINI_JUDGE_MODEL", gemini_model)
     llm = ChatGoogleGenerativeAI(
         model=gemini_model,
         google_api_key=gemini_key,

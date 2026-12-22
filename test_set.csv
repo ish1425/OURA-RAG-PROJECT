@@ -3,8 +3,28 @@ How many students were surveyed in the COVID-19 study?,"Approximately 1,500 unde
 What is the Markov property in an MDP?,"Given the current state and actions, the distribution of future states is conditionally independent of the earlier history.",MDP_notes.pdf,2
 How does value iteration handle stochastic transitions?,"It minimizes immediate cost plus the expected value of the next state, weighting each next state by its transition probability.",MDP_notes.pdf,10
 "According to the COVID study, how did lower-income students compare with higher-income students in delayed graduation risk, and what mechanism explained part of the gap?",Lower-income students were reported as more likely to delay graduation (55% more likely in the abstract); differing economic and health shocks together explained about 40% of the delayed-graduation gap.,Covid research paper.pdf,2;15
-How do the book?s linear algebra and neural network discussions connect matrix operations with model computation?,"Matrix-vector multiplication is a core operation, and a feed-forward network can compose linear layers (with nonlinearities between them) to transform input vectors.",deep-learning-material-dept-ece-ase-blr-1.pdf,21;101
+How do the book's linear algebra and neural network discussions connect matrix operations with model computation?,"Matrix-vector multiplication is a core operation, and a feed-forward network can compose linear layers (with nonlinearities between them) to transform input vectors.",deep-learning-material-dept-ece-ase-blr-1.pdf,21;101
 How does the paper describe the survey sample and its recruitment?,"Undergraduates at ASU were invited through the My ASU website to complete an online survey for $10; the sample target was 1,500.",Covid research paper.pdf,2;6
+What share of students delayed graduation because of COVID-19?,13%.,Covid research paper.pdf,2
+"What share lost a job, internship, or job offer?",40%.,Covid research paper.pdf,2
+What share expected to earn less at age 35?,29%.,Covid research paper.pdf,2
+What happened to study time for the two extreme quartiles of students?,"One quarter increased study time by more than 4 hours per week, while another quarter decreased it by more than 5 hours per week.",Covid research paper.pdf,2
+When was the study survey posted?,"April 23, during the second-to-last week of instruction for the spring semester.",Covid research paper.pdf,6
+How much were participants paid for taking the survey?,$10.,Covid research paper.pdf,6
+What average change in semester-level GPA did the study report?,A decline of 0.17 points.,Covid research paper.pdf,9
+What proportion withdrew from a class during the spring semester?,11%.,Covid research paper.pdf,9
+How much of the lower-income delayed-graduation gap did economic and health shocks explain?,Approximately 40%.,Covid research paper.pdf,15
+"In the Tetris MDP example, what defines the state?",The board configuration and the current piece.,MDP_notes.pdf,4
+What is the horizon in an MDP?,The number of steps after which the problem is considered over.,MDP_notes.pdf,3
+What is the immediate cost of a non-goal state in the grid robot example?,A cost of +1.,MDP_notes.pdf,6
+What is the cost at the goal state in the grid robot example?,Zero; the goal is terminal and absorbing.,MDP_notes.pdf,6
+What does the greedy approach do in the deterministic MDP search discussion?,It chooses the action at the current time that minimizes immediate cost.,MDP_notes.pdf,5
+What condition guarantees convergence of the optimal value function in the infinite-horizon setting described in the notes?,"A discount factor less than 1, assuming rewards are finite as stated.",MDP_notes.pdf,12
+What is an identity matrix?,A square matrix with ones on its main diagonal and zeros elsewhere; multiplying by it leaves a compatible matrix unchanged.,deep-learning-material-dept-ece-ase-blr-1.pdf,21
+How does the book define a minibatch?,A subset of the total dataset used to compute the error surface in an iteration of minibatch gradient descent.,deep-learning-material-dept-ece-ase-blr-1.pdf,81
+What is the stated purpose of Adam's corrective measures?,"They address zero-initialization bias, a weakness attributed to RMSProp, while combining core ideas of RMSProp with momentum.",deep-learning-material-dept-ece-ase-blr-1.pdf,131
+What test accuracy did the book report for its MNIST model after 40 epochs?,91%.,deep-learning-material-dept-ece-ase-blr-1.pdf,108
+What does the book identify as PyTorch's primary data structure for numerical information?,Tensors.,deep-learning-material-dept-ece-ase-blr-1.pdf,95
 What exact policy and participant score does the Tetris example report?,UNANSWERABLE,,
 "What was the name of the individual ASU student with the largest GPA decline, and what was their GPA?",UNANSWERABLE,,
 Which exact Mistral model version did the authors of the MDP notes use to run their experiments?,UNANSWERABLE,,
