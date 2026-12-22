@@ -1,0 +1,11 @@
+﻿question,expected_answer,source_file,page
+How many students were surveyed in the COVID-19 study?,"Approximately 1,500 undergraduate students at Arizona State University.",Covid research paper.pdf,2
+What is the Markov property in an MDP?,"Given the current state and actions, the distribution of future states is conditionally independent of the earlier history.",MDP_notes.pdf,2
+How does value iteration handle stochastic transitions?,"It minimizes immediate cost plus the expected value of the next state, weighting each next state by its transition probability.",MDP_notes.pdf,10
+"According to the COVID study, how did lower-income students compare with higher-income students in delayed graduation risk, and what mechanism explained part of the gap?",Lower-income students were reported as more likely to delay graduation (55% more likely in the abstract); differing economic and health shocks together explained about 40% of the delayed-graduation gap.,Covid research paper.pdf,2;15
+How do the book?s linear algebra and neural network discussions connect matrix operations with model computation?,"Matrix-vector multiplication is a core operation, and a feed-forward network can compose linear layers (with nonlinearities between them) to transform input vectors.",deep-learning-material-dept-ece-ase-blr-1.pdf,21;101
+How does the paper describe the survey sample and its recruitment?,"Undergraduates at ASU were invited through the My ASU website to complete an online survey for $10; the sample target was 1,500.",Covid research paper.pdf,2;6
+What exact policy and participant score does the Tetris example report?,UNANSWERABLE,,
+"What was the name of the individual ASU student with the largest GPA decline, and what was their GPA?",UNANSWERABLE,,
+Which exact Mistral model version did the authors of the MDP notes use to run their experiments?,UNANSWERABLE,,
+What was the exact random seed used for the MNIST training run?,UNANSWERABLE,,

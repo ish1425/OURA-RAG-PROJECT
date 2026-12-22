@@ -1,0 +1,19 @@
+{
+  "evaluation_valid": true,
+  "status": "Valid evaluation run",
+  "question_count": 10,
+  "answerable_count": 6,
+  "unanswerable_count": 4,
+  "k": 4,
+  "retrieval_hit_rate_at_k": 0.3333,
+  "answer_correctness_rate": 0.6667,
+  "citation_accuracy_rate": 0.8333,
+  "correct_and_cited_rate": 0.6667,
+  "unanswerable_correct_decline_rate": 1.0,
+  "median_response_time_seconds": 1.7668,
+  "p95_response_time_seconds": 5.4148,
+  "response_time_scope": "answer generation only; excludes retrieval and LLM judge",
+  "page_numbering": "CSV and results use one-based pages, as shown by the app",
+  "answer_model": "gemini-2.5-flash via Gemini",
+  "judge_model": "gemini-2.5-flash via Gemini"
+}

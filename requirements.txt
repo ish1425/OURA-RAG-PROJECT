@@ -4,6 +4,7 @@ langchain-community
 
 langchain-openai
 langchain-mistralai
+langchain-google-genai
 
 chromadb
 
